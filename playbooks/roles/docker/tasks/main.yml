@@ -1,0 +1,31 @@
+#SPDX-License-Identifier: MIT-0
+---
+# tasks file for role/docker
+
+- name: update system
+  apt:
+    name: "*"
+    state: latest
+
+- name: Install Docker.io
+  apt:
+    name: docker.io
+    state: latest
+
+- name: Add User to Docker Group
+  user:
+    name: "{{ item }}"
+    groups: docker
+    append: true
+  loop: "{{ docker_users }}"
+
+- name: Register Docker Version
+  command: docker --version
+  register: docker_version
+
+- name: Show docker Version
+  debug:
+    msg: "{{ docker_version }}"
+
+- name: Show Running Containers
+  command: docker ps 

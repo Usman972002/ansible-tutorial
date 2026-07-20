@@ -12,7 +12,9 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1784271197,,"wq"
+|2,0,1784539933,,"wq"
+:q!
+|2,0,1784292576,,"q!"
 
 # Search String History (newest to oldest):
 
@@ -23,232 +25,314 @@
 # Debug Line History (newest to oldest):
 
 # Registers:
+""-	CHAR	0
+	:
+|3,1,36,0,1,0,1784539633,":"
 
 # File marks:
-'0  25  0  ~/playbooks/setup_nginx.yml
-|4,48,25,0,1784271197,"~/playbooks/setup_nginx.yml"
-'1  17  0  ~/playbooks/index.html
-|4,49,17,0,1784270823,"~/playbooks/index.html"
-'2  17  17  ~/playbooks/show_secrets.yml
-|4,50,17,17,1784270580,"~/playbooks/show_secrets.yml"
-'3  1  15  ~/playbooks/vault_password.txt
-|4,51,1,15,1784270016,"~/playbooks/vault_password.txt"
-'4  5  11  ~/playbooks/show_secrets.yml
-|4,52,5,11,1784269776,"~/playbooks/show_secrets.yml"
-'5  5  11  ~/playbooks/show_secrets.yml
-|4,53,5,11,1784269776,"~/playbooks/show_secrets.yml"
-'6  16  41  ~/playbooks/show_secrets.yml
-|4,54,16,41,1784269690,"~/playbooks/show_secrets.yml"
-'7  16  41  ~/playbooks/show_secrets.yml
-|4,55,16,41,1784269690,"~/playbooks/show_secrets.yml"
-'8  15  41  ~/playbooks/show_secrets.yml
-|4,56,15,41,1784269690,"~/playbooks/show_secrets.yml"
-'9  15  41  ~/playbooks/show_secrets.yml
-|4,57,15,41,1784269690,"~/playbooks/show_secrets.yml"
+'0  31  20  ~/playbooks/roles/docker/tasks/main.yml
+|4,48,31,20,1784539933,"~/playbooks/roles/docker/tasks/main.yml"
+'1  4  7  ~/playbooks/install_docker_with_role.yml
+|4,49,4,7,1784539647,"~/playbooks/install_docker_with_role.yml"
+'2  4  5  ~/playbooks/install_docker_with_role.yml
+|4,50,4,5,1784539609,"~/playbooks/install_docker_with_role.yml"
+'3  5  5  ~/playbooks/install_docker_with_role.yml
+|4,51,5,5,1784539505,"~/playbooks/install_docker_with_role.yml"
+'4  5  5  ~/playbooks/install_docker_with_role.yml
+|4,52,5,5,1784539505,"~/playbooks/install_docker_with_role.yml"
+'5  5  5  ~/playbooks/install_docker_with_role.yml
+|4,53,5,5,1784539505,"~/playbooks/install_docker_with_role.yml"
+'6  5  5  ~/playbooks/install_docker_with_role.yml
+|4,54,5,5,1784539505,"~/playbooks/install_docker_with_role.yml"
+'7  5  8  ~/playbooks/install_docker_with_role.yml
+|4,55,5,8,1784539459,"~/playbooks/install_docker_with_role.yml"
+'8  5  8  ~/playbooks/install_docker_with_role.yml
+|4,56,5,8,1784539459,"~/playbooks/install_docker_with_role.yml"
+'9  5  8  ~/playbooks/install_docker_with_role.yml
+|4,57,5,8,1784539459,"~/playbooks/install_docker_with_role.yml"
 
 # Jumplist (newest first):
--'  25  0  ~/playbooks/setup_nginx.yml
-|4,39,25,0,1784271197,"~/playbooks/setup_nginx.yml"
--'  1  0  ~/playbooks/setup_nginx.yml
-|4,39,1,0,1784270884,"~/playbooks/setup_nginx.yml"
--'  17  0  ~/playbooks/index.html
-|4,39,17,0,1784270823,"~/playbooks/index.html"
--'  17  0  ~/playbooks/index.html
-|4,39,17,0,1784270823,"~/playbooks/index.html"
--'  1  0  ~/playbooks/index.html
-|4,39,1,0,1784270814,"~/playbooks/index.html"
--'  1  0  ~/playbooks/index.html
-|4,39,1,0,1784270814,"~/playbooks/index.html"
--'  17  17  ~/playbooks/show_secrets.yml
-|4,39,17,17,1784270580,"~/playbooks/show_secrets.yml"
--'  17  17  ~/playbooks/show_secrets.yml
-|4,39,17,17,1784270580,"~/playbooks/show_secrets.yml"
--'  17  17  ~/playbooks/show_secrets.yml
-|4,39,17,17,1784270580,"~/playbooks/show_secrets.yml"
--'  17  17  ~/playbooks/show_secrets.yml
-|4,39,17,17,1784270580,"~/playbooks/show_secrets.yml"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784270549,"~/playbooks/show_secrets.yml"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784270549,"~/playbooks/show_secrets.yml"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784270549,"~/playbooks/show_secrets.yml"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784270549,"~/playbooks/show_secrets.yml"
--'  1  15  ~/playbooks/vault_password.txt
-|4,39,1,15,1784270016,"~/playbooks/vault_password.txt"
--'  1  15  ~/playbooks/vault_password.txt
-|4,39,1,15,1784270016,"~/playbooks/vault_password.txt"
--'  1  15  ~/playbooks/vault_password.txt
-|4,39,1,15,1784270016,"~/playbooks/vault_password.txt"
--'  1  15  ~/playbooks/vault_password.txt
-|4,39,1,15,1784270016,"~/playbooks/vault_password.txt"
--'  1  15  ~/playbooks/vault_password.txt
-|4,39,1,15,1784270016,"~/playbooks/vault_password.txt"
--'  1  15  ~/playbooks/vault_password.txt
-|4,39,1,15,1784270016,"~/playbooks/vault_password.txt"
--'  1  15  ~/playbooks/vault_password.txt
-|4,39,1,15,1784270016,"~/playbooks/vault_password.txt"
--'  1  15  ~/playbooks/vault_password.txt
-|4,39,1,15,1784270016,"~/playbooks/vault_password.txt"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784269776,"~/playbooks/show_secrets.yml"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784269776,"~/playbooks/show_secrets.yml"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784269776,"~/playbooks/show_secrets.yml"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784269776,"~/playbooks/show_secrets.yml"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784269776,"~/playbooks/show_secrets.yml"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784269776,"~/playbooks/show_secrets.yml"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784269776,"~/playbooks/show_secrets.yml"
--'  5  11  ~/playbooks/show_secrets.yml
-|4,39,5,11,1784269776,"~/playbooks/show_secrets.yml"
--'  16  41  ~/playbooks/show_secrets.yml
-|4,39,16,41,1784269763,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269763,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269763,"~/playbooks/show_secrets.yml"
--'  16  41  ~/playbooks/show_secrets.yml
-|4,39,16,41,1784269763,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269763,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269763,"~/playbooks/show_secrets.yml"
--'  16  41  ~/playbooks/show_secrets.yml
-|4,39,16,41,1784269763,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269763,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269763,"~/playbooks/show_secrets.yml"
--'  16  41  ~/playbooks/show_secrets.yml
-|4,39,16,41,1784269763,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269763,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269763,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269690,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269690,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269690,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269690,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269690,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269690,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269690,"~/playbooks/show_secrets.yml"
--'  15  41  ~/playbooks/show_secrets.yml
-|4,39,15,41,1784269690,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  1  0  ~/playbooks/show_secrets.yml
-|4,39,1,0,1784269578,"~/playbooks/show_secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
--'  4  22  ~/playbooks/secrets.yml
-|4,39,4,22,1784269563,"~/playbooks/secrets.yml"
+-'  31  20  ~/playbooks/roles/docker/tasks/main.yml
+|4,39,31,20,1784539933,"~/playbooks/roles/docker/tasks/main.yml"
+-'  1  0  ~/playbooks/roles/docker/tasks/main.yml
+|4,39,1,0,1784539889,"~/playbooks/roles/docker/tasks/main.yml"
+-'  4  7  ~/playbooks/install_docker_with_role.yml
+|4,39,4,7,1784539647,"~/playbooks/install_docker_with_role.yml"
+-'  4  7  ~/playbooks/install_docker_with_role.yml
+|4,39,4,7,1784539647,"~/playbooks/install_docker_with_role.yml"
+-'  4  5  ~/playbooks/install_docker_with_role.yml
+|4,39,4,5,1784539609,"~/playbooks/install_docker_with_role.yml"
+-'  4  5  ~/playbooks/install_docker_with_role.yml
+|4,39,4,5,1784539609,"~/playbooks/install_docker_with_role.yml"
+-'  5  5  ~/playbooks/install_docker_with_role.yml
+|4,39,5,5,1784539603,"~/playbooks/install_docker_with_role.yml"
+-'  5  5  ~/playbooks/install_docker_with_role.yml
+|4,39,5,5,1784539603,"~/playbooks/install_docker_with_role.yml"
+-'  5  5  ~/playbooks/install_docker_with_role.yml
+|4,39,5,5,1784539603,"~/playbooks/install_docker_with_role.yml"
+-'  5  5  ~/playbooks/install_docker_with_role.yml
+|4,39,5,5,1784539603,"~/playbooks/install_docker_with_role.yml"
+-'  5  5  ~/playbooks/install_docker_with_role.yml
+|4,39,5,5,1784539505,"~/playbooks/install_docker_with_role.yml"
+-'  5  5  ~/playbooks/install_docker_with_role.yml
+|4,39,5,5,1784539505,"~/playbooks/install_docker_with_role.yml"
+-'  5  8  ~/playbooks/install_docker_with_role.yml
+|4,39,5,8,1784539459,"~/playbooks/install_docker_with_role.yml"
+-'  5  8  ~/playbooks/install_docker_with_role.yml
+|4,39,5,8,1784539459,"~/playbooks/install_docker_with_role.yml"
+-'  5  11  ~/playbooks/install_docker_with_role.yml
+|4,39,5,11,1784539388,"~/playbooks/install_docker_with_role.yml"
+-'  5  11  ~/playbooks/install_docker_with_role.yml
+|4,39,5,11,1784539388,"~/playbooks/install_docker_with_role.yml"
+-'  1  0  ~/playbooks/install_docker_with_role.yml
+|4,39,1,0,1784539311,"~/playbooks/install_docker_with_role.yml"
+-'  1  0  ~/playbooks/install_docker_with_role.yml
+|4,39,1,0,1784539311,"~/playbooks/install_docker_with_role.yml"
+-'  1  0  ~/playbooks/install_docker_with_role.yml
+|4,39,1,0,1784539311,"~/playbooks/install_docker_with_role.yml"
+-'  1  0  ~/playbooks/install_docker_with_role.yml
+|4,39,1,0,1784539311,"~/playbooks/install_docker_with_role.yml"
+-'  1  0  ~/playbooks/install_docker_with_role.yml
+|4,39,1,0,1784539311,"~/playbooks/install_docker_with_role.yml"
+-'  1  0  ~/playbooks/install_docker_with_role.yml
+|4,39,1,0,1784539311,"~/playbooks/install_docker_with_role.yml"
+-'  1  0  ~/playbooks/install_docker_with_role.yml
+|4,39,1,0,1784539311,"~/playbooks/install_docker_with_role.yml"
+-'  1  0  ~/playbooks/install_docker_with_role.yml
+|4,39,1,0,1784539311,"~/playbooks/install_docker_with_role.yml"
+-'  1  0  ~/playbooks/install_docker_with_role.yml
+|4,39,1,0,1784539311,"~/playbooks/install_docker_with_role.yml"
+-'  1  0  ~/playbooks/install_docker_with_role.yml
+|4,39,1,0,1784539311,"~/playbooks/install_docker_with_role.yml"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  4  39  ~/hosts.ini
+|4,39,4,39,1784539277,"~/hosts.ini"
+-'  10  12  ~/role/docker/handlers/main.yml
+|4,39,10,12,1784538910,"~/role/docker/handlers/main.yml"
+-'  10  12  ~/role/docker/handlers/main.yml
+|4,39,10,12,1784538910,"~/role/docker/handlers/main.yml"
+-'  10  12  ~/role/docker/handlers/main.yml
+|4,39,10,12,1784538910,"~/role/docker/handlers/main.yml"
+-'  10  12  ~/role/docker/handlers/main.yml
+|4,39,10,12,1784538910,"~/role/docker/handlers/main.yml"
+-'  10  12  ~/role/docker/handlers/main.yml
+|4,39,10,12,1784538910,"~/role/docker/handlers/main.yml"
+-'  10  12  ~/role/docker/handlers/main.yml
+|4,39,10,12,1784538910,"~/role/docker/handlers/main.yml"
+-'  10  12  ~/role/docker/handlers/main.yml
+|4,39,10,12,1784538910,"~/role/docker/handlers/main.yml"
+-'  10  12  ~/role/docker/handlers/main.yml
+|4,39,10,12,1784538910,"~/role/docker/handlers/main.yml"
+-'  10  12  ~/role/docker/handlers/main.yml
+|4,39,10,12,1784538910,"~/role/docker/handlers/main.yml"
+-'  10  12  ~/role/docker/handlers/main.yml
+|4,39,10,12,1784538910,"~/role/docker/handlers/main.yml"
 
 # History of marks within files (newest to oldest):
+
+> ~/playbooks/roles/docker/tasks/main.yml
+	*	1784539932	0
+	"	31	20
+	^	31	21
+	.	31	20
+	+	28	5
+	+	18	9
+	+	31	20
+
+> ~/playbooks/install_docker_with_role.yml
+	*	1784539646	0
+	"	4	7
+	^	4	8
+	.	4	7
+	+	5	6
+	+	4	7
+
+> ~/hosts.ini
+	*	1784539276	0
+	"	4	39
+	^	4	40
+	.	4	39
+	+	4	12
+	+	2	0
+	+	3	39
+	+	4	41
+	+	5	0
+	+	9	10
+	+	10	0
+	+	10	60
+	+	12	43
+	+	13	0
+	+	7	33
+	+	14	30
+	+	3	39
+	+	4	38
+	+	3	39
+	+	4	39
+	+	3	39
+	+	4	39
+
+> ~/role/docker/handlers/main.yml
+	*	1784538908	0
+	"	10	12
+	^	10	13
+	.	10	12
+	+	5	0
+	+	6	14
+	+	10	12
+
+> ~/role/docker/tasks/main.yml
+	*	1784538813	0
+	"	29	0
+	^	29	0
+	.	22	15
+	+	17	16
+	+	29	0
+	+	18	16
+	+	17	21
+	+	28	37
+	+	26	26
+	+	28	26
+	+	22	15
+
+> ~/role/docker/vars/main.yml
+	*	1784292614	0
+	"	6	9
+	^	6	10
+	.	6	9
+	+	6	9
+
+> ~/role/docker/defaults/main.yml
+	*	1784292573	0
+	"	1	0
+
+> ~/host.ini
+	*	1784290929	0
+	"	1	0
 
 > ~/playbooks/setup_nginx.yml
 	*	1784271195	0
@@ -302,23 +386,3 @@
 	+	5	23
 	+	10	36
 	+	6	14
-
-> ~/hosts.ini
-	*	1784268366	0
-	"	4	38
-	^	4	39
-	.	4	38
-	+	4	12
-	+	2	0
-	+	3	39
-	+	4	41
-	+	5	0
-	+	9	10
-	+	10	0
-	+	10	60
-	+	12	43
-	+	13	0
-	+	7	33
-	+	14	30
-	+	3	39
-	+	4	38
